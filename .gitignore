@@ -1,0 +1,99 @@
+# Xcode
+*.xcodeproj/
+*.playground
+xcuserdata/
+*.xcworkspace/
+.DS_Store
+DerivedData/
+
+# Swift Package Manager
+.build/
+Packages/
+*.package/
+.swiftpm/xcode/
+
+# Cocoapods
+Pods/
+Podfile.lock
+*.podspec.lock
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.bundle
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/
+*.gcov
+*.gcda
+*.gcno
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Editor
+*.sublime-workspace
+*.sublime-project
+
+# Xcode specific
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+profile
+xcuserdata/
+
+# Swift specific
+.swiftpm/
+Package.resolved
+
+# Fastlane
+fastlane/report.xml
+fastlane/screenshots/
+fastlane/test_output/
+
+# Carthage
+Carthage/Build
+
+# Ruby/Gems
+Gemfile.lock
+
+# npm (if using node scripts)
+node_modules/
+npm-debug.log
+
+# Credentials (IMPORTANT - never commit these)
+secrets.json
+*.pem
+*.p8
+*.p12
+*.key
+*.cert
+api_keys.txt
+credentials.json
+.credentials
